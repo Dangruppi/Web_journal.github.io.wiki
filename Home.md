@@ -77,8 +77,8 @@ Let's do that later
     <h1><p><span id="lets">Let's do that later,</span><br><div id="second_line">
   a style and home repair journal</div></p></h1>
   </div>
-  <img id="couple" src="https://us.123rf.com/450wm/goodluz/goodluz1301/goodluz130100127/17161298-cheerful-married-couple-standing-on-the-beach.jpg?ver=6" itemprop="image" width="140" alt="Cheerful married couple standing on the beach Stock Photo - 17161298" title="Cheerful married couple standing on the beach Stock Photo - 17161298" id="compImg">  
-  <img id="house" src="https://pmcvariety.files.wordpress.com/2018/07/bradybunchhouse_sc_fi.jpg?w=140&amp;h=95&amp;crop=1" alt="pic of house">
+  <img id="couple" src=https://github.com/Dangruppi/Web_journal.github.io/commit/1674ddd63811bab65bf5b51da24a911f646ab722#diff-18dbdf5060ec72f30746156c2da35377 width="140" height="80" alt="Cheerful married couple">  
+  <img id="house" src=https://github.com/Dangruppi/Web_journal.github.io/commit/1674ddd63811bab65bf5b51da24a911f646ab722#diff-059e4d5b16acd4767def09ca429d8e9f width="140" height="80" alt="pic of house">
       
         <div id="sidescroll"><p>This is a web-journal detailing decor descisions, home repair, and pet pictures. I am studying HTML. This web page is a student practice page.</p></div>
 
